@@ -2,7 +2,7 @@
   "name": "msdrg",
   "package": "msdrg",
   "version": "1.0.0",
-  "title": "مكتبة msdrg — مكتبة msdrg للغة APL للغة APL",
+  "title": "مكتبة msdrg للغة APL",
   "description": "مكتبة msdrg للغة APL. كلمات عربية للغة APL تلف حزمة msdrg.",
   "entry": "msdrg_funcs.py",
   "license": "PSF-2.0",

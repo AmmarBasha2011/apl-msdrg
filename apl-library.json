@@ -1,20 +1,20 @@
 {
-  "name": "msdrg",
-  "package": "msdrg",
-  "version": "1.0.0",
-  "title": "مكتبة msdrg للغة APL",
-  "description": "مكتبة msdrg للغة APL. كلمات عربية للغة APL تلف حزمة msdrg.",
-  "entry": "msdrg_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "msdrg"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "msdrg"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-msdrg"
+ "name": "msdrg",
+ "package": "msdrg",
+ "version": "1.0.0",
+ "title": "مكتبة msdrg للغة APL",
+ "description": "تصنيف حالات المرضى بمجموعات MS-DRG بأسماء عربية: المطالبات والإجراءات.",
+ "entry": "msdrg_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "msdrg"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "msdrg"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-msdrg"
 }

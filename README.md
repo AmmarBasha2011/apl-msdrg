@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة msdrg للغة APL
 
 مكتبة msdrg للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `msdrg`.
